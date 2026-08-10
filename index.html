@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Safari Explorer Octocat — MLH Octodex Challenge</title>
+<meta name="description" content="An original Octocat variant: a safari explorer, made for the MLH Octocat Drawing Contest.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg-1:#241d14;
+    --bg-2:#3a2c1a;
+    --cream:#f3e9d2;
+    --khaki:#c2b280;
+    --terracotta:#d68b57;
+    --terracotta-deep:#a85f33;
+    --line:rgba(243,233,210,0.18);
+  }
+
+  *{box-sizing:border-box;}
+
+  body{
+    margin:0;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:6vw 5vw;
+    background:
+      radial-gradient(ellipse at 70% 10%, #4a3620 0%, transparent 55%),
+      linear-gradient(180deg, var(--bg-1) 0%, var(--bg-2) 100%);
+    color:var(--cream);
+    font-family:'Work Sans', sans-serif;
+  }
+
+  main{
+    max-width:640px;
+    width:100%;
+    text-align:center;
+  }
+
+  .eyebrow{
+    font-size:0.72rem;
+    letter-spacing:0.22em;
+    text-transform:uppercase;
+    color:var(--khaki);
+    margin:0 0 1.4rem;
+  }
+
+  figure{
+    margin:0 0 2.2rem;
+    padding:0;
+  }
+
+  .art-frame{
+    background:linear-gradient(180deg, #ffd98a1a, #f4914a12);
+    border:1px solid var(--line);
+    border-radius:18px;
+    padding:2.2rem;
+    animation:rise 900ms ease-out;
+  }
+
+  img{
+    width:100%;
+    max-width:420px;
+    height:auto;
+    display:block;
+    margin:0 auto;
+    filter:drop-shadow(0 18px 30px rgba(0,0,0,0.45));
+  }
+
+  h1{
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    font-style:italic;
+    font-size:clamp(1.9rem, 5vw, 2.8rem);
+    line-height:1.1;
+    margin:0 0 0.9rem;
+    color:var(--cream);
+  }
+
+  p.lede{
+    font-size:1.02rem;
+    line-height:1.6;
+    color:var(--cream);
+    opacity:0.85;
+    max-width:480px;
+    margin:0 auto 2.2rem;
+  }
+
+  .compass{
+    width:34px;
+    height:34px;
+    margin:0 auto 2.2rem;
+    opacity:0.75;
+  }
+
+  .meta{
+    display:flex;
+    flex-wrap:wrap;
+    gap:0.6rem;
+    justify-content:center;
+    margin:0 0 2.4rem;
+    padding:0;
+    list-style:none;
+  }
+
+  .meta li{
+    font-size:0.8rem;
+    letter-spacing:0.02em;
+    color:var(--terracotta);
+    border:1px solid var(--terracotta-deep);
+    border-radius:999px;
+    padding:0.35rem 0.9rem;
+  }
+
+  footer{
+    border-top:1px solid var(--line);
+    padding-top:1.6rem;
+    font-size:0.85rem;
+    color:var(--khaki);
+  }
+
+  footer a{
+    color:var(--cream);
+    text-decoration:none;
+    border-bottom:1px solid var(--terracotta-deep);
+  }
+
+  footer a:hover{
+    color:var(--terracotta);
+    border-color:var(--terracotta);
+  }
+
+  @keyframes rise{
+    from{opacity:0; transform:translateY(14px);}
+    to{opacity:1; transform:translateY(0);}
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    .art-frame{animation:none;}
+  }
+</style>
+</head>
+<body>
+<main>
+  <p class="eyebrow">MLH Octocat Drawing Contest</p>
+
+  <figure>
+    <div class="art-frame">
+      <img src="assets/safari_octocat.svg" alt="Safari Explorer Octocat: a cat-octopus mascot wearing a khaki safari hat and binoculars, holding a walking stick, standing on the savanna at sunset with Mount Kenya in the background.">
+    </div>
+  </figure>
+
+  <h1>The Safari Explorer Octocat</h1>
+  <p class="lede">
+    An original Octocat variant built for a Nairobi savanna sunset — pith helmet,
+    binoculars, a walking stick, and a Kenyan-flag bandana, with Mount Kenya
+    on the horizon.
+  </p>
+
+  <svg class="compass" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <circle cx="50" cy="50" r="46" stroke="#c2b280" stroke-width="1.5"/>
+    <path d="M50 10 L58 50 L50 90 L42 50 Z" fill="#d68b57"/>
+    <path d="M10 50 L50 42 L90 50 L50 58 Z" fill="#c2b280"/>
+    <circle cx="50" cy="50" r="4" fill="#f3e9d2"/>
+  </svg>
+
+  <ul class="meta">
+    <li>Hand-coded SVG</li>
+    <li>Original character design</li>
+    <li>Safari / Nairobi theme</li>
+  </ul>
+
+  <footer>
+    Drawn by Collin Powell &middot;
+    <a href="https://github.com/powel743">github.com/powel743</a> &middot;
+    <a href="https://octodex.github.com/">Octodex inspiration</a>
+  </footer>
+</main>
+</body>
+</html>

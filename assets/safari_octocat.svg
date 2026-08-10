@@ -1,0 +1,138 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFD98A"/>
+      <stop offset="55%" stop-color="#FFB25E"/>
+      <stop offset="100%" stop-color="#F4914A"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C7A54B"/>
+      <stop offset="100%" stop-color="#9C7F35"/>
+    </linearGradient>
+  </defs>
+
+  <!-- sky -->
+  <rect x="0" y="0" width="800" height="620" fill="url(#sky)"/>
+
+  <!-- sun -->
+  <circle cx="610" cy="150" r="95" fill="#FFF3D0" opacity="0.45"/>
+  <circle cx="610" cy="150" r="58" fill="#FFF8E4"/>
+
+  <!-- mountain (Mount Kenya-ish twin-peak silhouette) -->
+  <polygon points="55,470 150,340 190,375 245,270 275,310 340,235 375,285 420,240 460,470" fill="#8C7B93" opacity="0.6"/>
+  <polygon points="330,255 375,285 355,300 335,270" fill="#FFFFFF" opacity="0.75"/>
+  <polygon points="240,290 275,310 258,325 235,300" fill="#FFFFFF" opacity="0.6"/>
+
+  <!-- distant birds -->
+  <path d="M110,150 q10,-12 20,0 q10,-12 20,0" stroke="#7a4b2a" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M175,185 q8,-10 16,0 q8,-10 16,0" stroke="#7a4b2a" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+  <!-- acacia tree -->
+  <g>
+    <rect x="92" y="380" width="14" height="120" fill="#6B4226"/>
+    <ellipse cx="99" cy="358" rx="92" ry="26" fill="#4C6B3A"/>
+    <ellipse cx="58" cy="344" rx="42" ry="16" fill="#4C6B3A"/>
+    <ellipse cx="150" cy="344" rx="42" ry="16" fill="#4C6B3A"/>
+  </g>
+
+  <!-- ground -->
+  <path d="M0,560 Q400,500 800,560 L800,800 L0,800 Z" fill="url(#ground)"/>
+  <g stroke="#6E5A22" stroke-width="4" stroke-linecap="round">
+    <path d="M100,760 q6,-24 0,-34"/>
+    <path d="M112,760 q0,-28 8,-36"/>
+    <path d="M660,780 q6,-24 0,-34"/>
+    <path d="M674,780 q0,-28 8,-36"/>
+  </g>
+
+  <!-- walking stick (behind arm) -->
+  <line x1="565" y1="765" x2="605" y2="515" stroke="#7a4b2a" stroke-width="10" stroke-linecap="round"/>
+
+  <!-- TENTACLES -->
+  <g fill="#C97B4A" stroke="#7A4526" stroke-width="4" stroke-linejoin="round">
+     <path d="M330,560 C260,600 230,660 250,730 C260,760 300,760 300,730 C280,680 300,630 350,590 Z"/>
+     <path d="M360,580 C320,630 310,690 330,750 C340,775 375,770 370,745 C355,700 365,650 395,600 Z"/>
+     <path d="M440,580 C480,630 490,690 470,750 C460,775 425,770 430,745 C445,700 435,650 405,600 Z"/>
+     <path d="M470,560 C540,600 570,660 550,730 C540,760 500,760 500,730 C520,680 500,630 450,590 Z"/>
+  </g>
+  <g fill="#A85F33">
+    <circle cx="270" cy="700" r="7"/>
+    <circle cx="280" cy="670" r="6"/>
+    <circle cx="345" cy="710" r="7"/>
+    <circle cx="352" cy="675" r="6"/>
+    <circle cx="455" cy="710" r="7"/>
+    <circle cx="448" cy="675" r="6"/>
+    <circle cx="530" cy="700" r="7"/>
+    <circle cx="520" cy="670" r="6"/>
+  </g>
+
+  <!-- BODY -->
+  <ellipse cx="400" cy="540" rx="130" ry="115" fill="#D68B57" stroke="#7A4526" stroke-width="4"/>
+
+  <!-- VEST -->
+  <path d="M290,500 C320,600 480,600 510,500 C500,470 470,455 400,455 C330,455 300,470 290,500 Z" fill="#C2B280" stroke="#8A7745" stroke-width="3"/>
+  <line x1="400" y1="470" x2="400" y2="580" stroke="#A8925B" stroke-width="4"/>
+  <circle cx="400" cy="500" r="5" fill="#8A7745"/>
+  <circle cx="400" cy="540" r="5" fill="#8A7745"/>
+  <rect x="330" y="500" width="36" height="26" rx="4" fill="none" stroke="#A8925B" stroke-width="3"/>
+
+  <!-- SCARF - Kenyan flag colors -->
+  <g>
+    <path d="M355,455 Q400,530 445,455 Z" fill="#000000"/>
+    <path d="M362,463 Q400,520 438,463 Z" fill="#FFFFFF"/>
+    <path d="M368,469 Q400,512 432,469 Z" fill="#BB0000"/>
+    <path d="M374,475 Q400,504 426,475 Z" fill="#FFFFFF"/>
+    <path d="M380,481 Q400,497 420,481 Z" fill="#006600"/>
+  </g>
+
+  <!-- BINOCULARS -->
+  <g>
+    <line x1="370" y1="468" x2="345" y2="498" stroke="#333" stroke-width="4"/>
+    <line x1="430" y1="468" x2="455" y2="498" stroke="#333" stroke-width="4"/>
+    <rect x="345" y="490" width="34" height="26" rx="6" fill="#2E2E2E"/>
+    <rect x="421" y="490" width="34" height="26" rx="6" fill="#2E2E2E"/>
+    <rect x="379" y="497" width="42" height="12" fill="#2E2E2E"/>
+    <circle cx="362" cy="503" r="9" fill="#1B1B1B"/>
+    <circle cx="438" cy="503" r="9" fill="#1B1B1B"/>
+  </g>
+
+  <!-- arm/tentacle gripping the walking stick -->
+  <path d="M478,598 C518,608 558,588 583,553 C593,538 578,518 563,533 C543,558 513,573 468,573 Z" fill="#C97B4A" stroke="#7A4526" stroke-width="4" stroke-linejoin="round"/>
+  <ellipse cx="578" cy="548" rx="12" ry="16" fill="#C97B4A" stroke="#7A4526" stroke-width="3" transform="rotate(-25 578 548)"/>
+
+  <!-- HEAD -->
+  <circle cx="400" cy="370" r="95" fill="#E0A46F" stroke="#7A4526" stroke-width="4"/>
+
+  <!-- HAT -->
+  <path d="M312,292 Q400,222 488,292 Q488,252 400,236 Q312,252 312,292 Z" fill="#C2B280" stroke="#8A7745" stroke-width="3"/>
+  <ellipse cx="400" cy="300" rx="150" ry="28" fill="#CBB98C" stroke="#8A7745" stroke-width="3"/>
+  <rect x="328" y="280" width="144" height="13" fill="#8A7745"/>
+
+  <!-- EARS poking out beside the hat -->
+  <polygon points="258,300 205,265 262,342" fill="#E0A46F" stroke="#7A4526" stroke-width="4" stroke-linejoin="round"/>
+  <polygon points="266,308 226,283 268,332" fill="#F6C9A0"/>
+  <polygon points="542,300 595,265 538,342" fill="#E0A46F" stroke="#7A4526" stroke-width="4" stroke-linejoin="round"/>
+  <polygon points="534,308 574,283 532,332" fill="#F6C9A0"/>
+
+  <!-- FACE -->
+  <ellipse cx="365" cy="382" rx="26" ry="30" fill="#FFFFFF"/>
+  <ellipse cx="435" cy="382" rx="26" ry="30" fill="#FFFFFF"/>
+  <circle cx="372" cy="388" r="12" fill="#241C13"/>
+  <circle cx="442" cy="388" r="12" fill="#241C13"/>
+  <circle cx="376" cy="383" r="4" fill="#FFFFFF"/>
+  <circle cx="446" cy="383" r="4" fill="#FFFFFF"/>
+
+  <!-- nose + mouth -->
+  <polygon points="400,407 392,417 408,417" fill="#B5654B"/>
+  <path d="M400,417 Q400,427 388,430" stroke="#5A3E2B" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M400,417 Q400,427 412,430" stroke="#5A3E2B" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+  <!-- whiskers -->
+  <g stroke="#5A3E2B" stroke-width="2" stroke-linecap="round">
+    <line x1="330" y1="402" x2="270" y2="394"/>
+    <line x1="330" y1="412" x2="270" y2="414"/>
+    <line x1="330" y1="422" x2="272" y2="432"/>
+    <line x1="470" y1="402" x2="530" y2="394"/>
+    <line x1="470" y1="412" x2="530" y2="414"/>
+    <line x1="470" y1="422" x2="528" y2="432"/>
+  </g>
+</svg>
